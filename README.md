@@ -1,3 +1,5 @@
+<p align="center"><img src="README-banner.svg" alt="YouTube Old Layout userscript" width="100%"></p>
+
 # YouTube - Old Layout (userscript)
 
 A Tampermonkey userscript that restores the classic YouTube watch-page layout: recommendations back in the sidebar, description and comments under the player.
